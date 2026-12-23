@@ -1,0 +1,4 @@
+data_label,segment,applicants,approved,conversion_pct,median_turnaround_days_approved,manual_review_share_pct
+SIMULATED,retail,3987,2800,70.23,5.1,22.5
+SIMULATED,hni,1499,1110,74.05,4.97,22.15
+SIMULATED,institutional,514,341,66.34,5.18,25.1

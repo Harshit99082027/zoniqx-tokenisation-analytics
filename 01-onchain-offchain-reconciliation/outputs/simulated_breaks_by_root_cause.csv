@@ -1,0 +1,5 @@
+data_label,root_cause_simulated,break_count,share_of_breaks_pct,value_at_risk_usd,share_of_value_at_risk_pct,median_age_business_days,breaks_aged_over_5_days
+SIMULATED,missed_corporate_action,36,17.06,8207924.34,30.79,9.0,30
+SIMULATED,stale_custodian_feed,65,30.81,6988021.88,26.21,6,37
+SIMULATED,pending_mint_burn,63,29.86,6196744.33,23.24,3,11
+SIMULATED,settlement_timing,47,22.27,5268184.92,19.76,2,0

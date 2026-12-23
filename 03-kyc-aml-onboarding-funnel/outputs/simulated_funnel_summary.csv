@@ -1,0 +1,9 @@
+data_label,funnel_step,applicants_reaching_step,share_of_signups_pct,step_conversion_from_previous_pct,drop_attributed_to_previous_step
+SIMULATED,signup,6000,100.0,100.0,0
+SIMULATED,identity_document,6000,100.0,100.0,0
+SIMULATED,address_proof,5586,93.1,93.1,414
+SIMULATED,liveness_check,5288,88.13,94.67,298
+SIMULATED,source_of_funds,5009,83.48,94.72,279
+SIMULATED,aml_screening,4553,75.88,90.9,456
+SIMULATED,accreditation_check,4341,72.35,95.34,212
+SIMULATED,approved,4251,70.85,97.93,90

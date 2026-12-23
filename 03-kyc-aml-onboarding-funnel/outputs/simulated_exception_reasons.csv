@@ -1,0 +1,17 @@
+data_label,exception_reason_simulated,applicant_count,share_of_exceptions_pct
+SIMULATED,blurry_or_cropped_image,211,12.06
+SIMULATED,income_proof_incomplete,153,8.75
+SIMULATED,missing_bank_statement,153,8.75
+SIMULATED,expired_document,148,8.46
+SIMULATED,name_mismatch,133,7.6
+SIMULATED,liveness_poor_lighting,125,7.15
+SIMULATED,address_older_than_90_days,119,6.8
+SIMULATED,unsupported_document_type,101,5.77
+SIMULATED,high_risk_jurisdiction_edd,100,5.72
+SIMULATED,accreditation_check_not_completed,90,5.15
+SIMULATED,liveness_face_mismatch,86,4.92
+SIMULATED,crypto_wallet_source_unverified,78,4.46
+SIMULATED,third_party_funding_unexplained,72,4.12
+SIMULATED,liveness_session_timeout,68,3.89
+SIMULATED,adverse_media_review,58,3.32
+SIMULATED,sanctions_or_pep_match_review,54,3.09
